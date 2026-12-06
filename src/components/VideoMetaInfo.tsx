@@ -84,7 +84,7 @@ export default function VideoMetaInfo() {
   }, [error]);
 
   return (
-    <div className="text-neutral-300 ">
+    <div className="text-neutral-300 my-20 ">
       <h1 className="text-center mb-4 text-xl">Video Inspector </h1>
       {videoFile ? (
         <VideoPlayerWIthMetaData file={videoFile} />
@@ -140,7 +140,7 @@ export default function VideoMetaInfo() {
       )}
       {videoFile && (
         <button
-          className="px-2 py-1 rounded bg-neutral-200 text-xs cursor-pointer text-neutral-900"
+          className="px-2 py-1 rounded bg-yellow-600 mt-4 font-medium text-xs cursor-pointer text-white"
           onClick={() => setVideoFile(null)}
         >
           Change the Video
